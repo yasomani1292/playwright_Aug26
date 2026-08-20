@@ -1,3 +1,5 @@
+// WAP to validate the username and password. Store a password in a variable. If the entered password matches, print "Login successful", otherwise print "Wrong password".
+
 let password = "Yasothai"
 let username = "Mani"
 
@@ -8,7 +10,14 @@ else {
     console.log("Wrong password")
 }
 
-let weather = 0;
+
+// WAP to display the temperature of the room: 
+// Given temperature:
+// Above 40 → "Very Hot"
+// 30–40 → "Hot"
+// 20–29 → "Normal"
+// Below 20 → "Cold"
+// let weather = 0;
 
 if (weather > 40) {
     console.log("Very Hot");
@@ -24,7 +33,7 @@ else {
 }
 
 
-
+// WAP to display the grade of student when the marks are given
 
 let marks = 100;
 
